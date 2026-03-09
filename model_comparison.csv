@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score
+Logistic Regression,0.815,0.8541,0.815,0.7865
+Random Forest,0.9638,0.9653,0.9638,0.9631
+GBT (Tuned),0.9692,0.9705,0.9692,0.9688
